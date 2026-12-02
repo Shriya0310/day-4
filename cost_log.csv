@@ -1,0 +1,4 @@
+timestamp,model,input_tokens,output_tokens,estimated_cost_usd
+2026-12-02T16:52:17.491325,openai/gpt-oss-20b,86,35,2.722e-05
+2026-12-02T16:56:39.655465,openai/gpt-oss-20b,89,49,3.2770000000000006e-05
+2026-12-02T16:56:54.238217,openai/gpt-oss-20b,137,46,3.985e-05
